@@ -1,6 +1,6 @@
 Welcome to the QAP-13onl wiki!
 
-Результат работы выкладываем в Github https://github.com/eugene-okulik/QAP-13onl 
+Результат работы выкладываем в Github https://github.com/eugene-okulik/QAP-13onl   
 Для этого:  
 * Переходим в ветку main
 * Получаем последнюю версию ветки (git pull)  
